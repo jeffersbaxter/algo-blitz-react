@@ -571,7 +571,7 @@ const styles = {
   dropIndicator: {
     color: '#00d4ff',
     textAlign: 'center',
-    fontSize: '14px',
+    fontSize: '23px',
     lineHeight: '55px',
   },
 };
